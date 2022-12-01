@@ -10,7 +10,7 @@
 
 
 ## Terminal Setup :
-Use Powershell with Admin privileges
+Use Developer Powershell for VS 2022 with Admin privileges
 
 ```shell
 set-executionpolicy remotesigned
