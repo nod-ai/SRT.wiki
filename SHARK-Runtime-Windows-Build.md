@@ -72,4 +72,4 @@ git submodule update --init
 ./build_tools/python_deploy/build_windows.ps1
 ```
 
-More upstream documentation available at: https://iree-org.github.io/iree/building-from-source/python-bindings-and-importers/
+More upstream documentation available [here](https://iree-org.github.io/iree/building-from-source/python-bindings-and-importers/).
