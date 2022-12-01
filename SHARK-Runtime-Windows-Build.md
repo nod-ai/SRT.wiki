@@ -25,9 +25,9 @@ notepad $PROFILE
 Add the following snippet into your .ps1
 
 ```
-cmd.exe /c "call `"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat`" && set > C:\vcvars.txt"
+cmd.exe /c "call `"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat`" && set > %temp%\vcvars.txt"
 
-Get-Content "C:\vcvars.txt" | Foreach-Object {
+Get-Content "%temp%\vcvars.txt" | Foreach-Object {
           if ($_ -match "^(.*?)=(.*)$") {
                       Set-Content "env:\$($matches[1])" $matches[2]
                         }
